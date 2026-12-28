@@ -1,0 +1,5 @@
+name: "repository_cleanup"
+title: "Repository and Organization Cleanup"
+description: "Inventory, classify, rebuild, and delete repositories and organizations without deleting the wrong thing, and verify dependency-update batches before presenting them for approval, when asked to clean up, reorganize, or rebuild repositories or an account."
+category: "Work and knowledge"
+include_in_prompt: true

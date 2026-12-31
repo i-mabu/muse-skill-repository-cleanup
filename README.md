@@ -1,13 +1,13 @@
 # 🧹 Repository and Organization Cleanup
 
-[日本語](README.ja.md)
+[English](README.en.md) | [日本語](README.md)
 
-A Muse skill for inventorying, classifying, rebuilding, and deleting repositories and organizations without deleting the wrong thing: exact-name keep and delete lists, mirror backups before deletion, deployment-route checks, convention rollouts across repositories, and verification of dependency-update batches before they are presented for approval.
+リポジトリと組織を、誤って消すことなく棚卸し・分類・再構築・削除するためのClaude Skillです。正確な名前による残す一覧と消す一覧、削除前のミラーバックアップ、デプロイ経路の確認、リポジトリ横断の規約展開、承認前に行う依存関係更新バッチの検証を扱います。
 
-## Usage
+## 使い方
 
-Install this repository as a Muse custom skill (a directory containing `SKILL.md` and `skill.yaml`), then ask Muse for work in this area; the skill's `description` in `skill.yaml` decides when it is loaded.
+このリポジトリをClaudeのカスタムSkill（`SKILL.md` と `skill.yaml` を含むディレクトリ）として配置し、この分野の作業を依頼してください。読み込みの判断は `skill.yaml` の `description` で行われます。
 
-## License
+## ライセンス
 
-MIT License. See [LICENSE](LICENSE).
+MITライセンスです。詳細は [LICENSE](LICENSE) を参照してください。
